@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "target": "es6",
+    "lib": ["es5", "ES6", "es2017", "dom", "ES2021.String", "ES2021"],
+    "types": ["node"],
+    "resolveJsonModule": true,
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "allowJs": false,
+    "baseUrl": ".",
+    "paths": {
+      "@pages/*": ["playwright/pages/*"],
+      "@helpers/*": ["playwright/helpers/*"],
+      "@interfaces/*": ["playwright/interfaces/*"],
+      "@fixtures/*": ["playwright/fixtures/*"],
+      // "helpers/*": ["playwright/helpers/*"],
+      // "interfaces/*": ["playwright/interfaces/*"],
+      // "fixtures/*": ["playwright/fixtures/*"],
+      // "pages/*": ["playwright/pages/*"]
+    },
+    "strict": true,
+    "noEmit": true
+  },
+  "include": ["playwright/**/*.ts", "playwright.config.ts"]
+}
