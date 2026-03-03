@@ -1,6 +1,6 @@
 import { topMenuItems } from '@fixtures/constants';
 import { test } from '@pages/testExtender';
-import { fixtures } from '@fixtures/fixtures';
+import { fixtures } from '@fixtures/user.fixtures';
 
 test.describe('Login', { tag: ['@depositing'] }, () => {
   test.beforeEach(async ({ homePage }) => {

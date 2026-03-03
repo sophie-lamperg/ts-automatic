@@ -7,6 +7,8 @@ import LoginPage from '@pages/loginPage';
 import RoutesPage from '@pages/routes';
 import SignupPage from '@pages/signupPage';
 import AccountCreatedPage from '@pages/accountCreatedPage';
+import { ContactUsPage } from './contactUsPage';
+import { TestCasesPage } from './testCasePage';
 
 type Pages = {
   api: APIClient;
@@ -15,6 +17,8 @@ type Pages = {
   routes: RoutesPage;
   signupPage: SignupPage;
   accountCreatedPage: AccountCreatedPage;
+  contactUsPage: ContactUsPage;
+  testCasesPage: TestCasesPage;
 };
 
 export const test = base.extend<Pages>({
@@ -35,6 +39,12 @@ export const test = base.extend<Pages>({
   },
   accountCreatedPage: async ({ page }, use) => {
     await use(new AccountCreatedPage(page));
+  },
+  contactUsPage: async ({ page }, use) => {
+    await use(new ContactUsPage(page));
+  },
+  testCasesPage: async ({ page }, use) => {
+    await use(new TestCasesPage(page));
   }
 });
 

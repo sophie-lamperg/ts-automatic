@@ -81,7 +81,7 @@ export default class BasePage {
 
   async clickMenuItem(menuItem: menuItems) {
     await test.step(`Click on the "${menuItem}" top menuitem`, async () => {
-      await this.generalElements.topMenuItems.filter({ hasText: menuItem }).click();
+      await this.generalElements.topMenuItems.filter({ hasText: menuItem }).click({ noWaitAfter: true });
     });
   }
 

@@ -83,12 +83,14 @@ export default defineConfig({
         ...devices['Desktop Chrome'],
         // channel: 'chrome',
         bypassCSP: true,
-        deviceScaleFactor: process.env.CI ? 1 : undefined,
+        //deviceScaleFactor: process.env.CI ? 1 : undefined,
+        deviceScaleFactor: 1,
         ignoreHTTPSErrors: true,
         javaScriptEnabled: true,
         launchOptions: process.env.CI ? undefined : { args: ['--start-maximized'] },
         navigationTimeout: 30000,
-        viewport: process.env.CI ? { height: 1200, width: 1600 } : null
+       // viewport: process.env.CI ? { height: 1200, width: 1600 } : null
+        viewport: { width: 1920, height: 1080 }
       }
     }
   ]

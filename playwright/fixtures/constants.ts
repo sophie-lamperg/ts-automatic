@@ -3,5 +3,7 @@ export const topMenuItems = {
   products: 'Products',
   loginSignUp: 'Signup / Login',
   logout: 'Logout',
-  deleteAccount: ' Delete Account'
+  deleteAccount: ' Delete Account',
+  contactUs: 'Contact us',
+  testCases: 'Test Cases'
 } as const;

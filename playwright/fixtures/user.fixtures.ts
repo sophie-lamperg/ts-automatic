@@ -1,6 +1,9 @@
 import { utils } from '@helpers/utils';
 
 class Fixtures {
+  randomContact() {
+    throw new Error("Method not implemented.");
+  }
   /* API Payload */
   /* UI Data */
   randomUser() {

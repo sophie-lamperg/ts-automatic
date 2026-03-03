@@ -24,7 +24,7 @@ export interface DateRange {
   month: string;
 }
 
-export type menuItems = 'Home' | 'Signup / Login' | 'Products' | 'Logout' | ' Delete Account';
+export type menuItems = 'Home' | 'Signup / Login' | 'Products' | 'Logout' | ' Delete Account' | 'Contact us' | 'Test Cases';
 
 export type accountPageHeadings = 'Account Deleted!' | 'Account Created!';
 
